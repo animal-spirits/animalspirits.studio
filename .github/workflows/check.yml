@@ -1,0 +1,18 @@
+name: check
+
+# Required by the main ruleset and run by the merge queue. Fails if index.html does not parse
+# or links a local file that is not in the repository.
+on:
+  pull_request:
+  merge_group:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: python3 .github/check.py index.html

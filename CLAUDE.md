@@ -16,3 +16,7 @@ Adopted 2026-12-07 from "LLM UI Smells" (https://gist.github.com/birep/bb865b279
 8. No stock "tasteful" look. Don't reach for a cream background, an editorial serif paired with a mono, terracotta, clay or sage accents, or decorative `//`. Fit the design to the medium and the domain; where a brand-kit choice resembles this look, the domain must motivate it.
 
 Before merging a UI change, check it against these eight rules and say in the PR body that you did.
+
+## Merging
+
+main merges through the merge queue on green CI (squash). Only our own PRs: never queue, auto-merge, approve or bypass a fork or outside PR.
